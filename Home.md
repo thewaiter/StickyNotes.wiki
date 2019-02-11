@@ -9,6 +9,7 @@ Now some command examples:
  * calendar -l4 (shows events in 4 days)
  * ncal -b (shows calendar for one month)
  * date (shows the current time and date)
+ * cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_cur_freq (shows the current cpu* frequency)
 
 Under the command entry is possible to set up the refresh period up to 1 hours (60 x 60)s.
 
