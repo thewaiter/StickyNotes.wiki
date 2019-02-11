@@ -10,12 +10,13 @@ Now some command examples:
  * ncal -b (shows calendar for one month)
  * date (shows the current time and date)
 
+Under the command entry is possible to set up the refresh period up to 1 hours (60 x 60)s.
+
 ![Command usage example](https://i.imgur.com/dBC2KEc.png)
 
 The main sticky window for showing text was created as TEXTBLOCK type which allows HTML-like tags. This is great for text formating. You can look at this page for more info:
 https://www.enlightenment.org/develop/legacy/program_guide/evas/textblock_objects
 
-Text formating example:
-https://i.imgur.com/9Dauv8w.png
+![Text formating example](https://i.imgur.com/9Dauv8w.png)
 
 
