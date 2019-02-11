@@ -10,8 +10,7 @@ Now some command examples:
  * ncal -b (shows calendar for one month)
  * date (shows the current time and date)
 
-
-[Command usage example](https://i.imgur.com/dBC2KEc.png)
+![Command usage example](https://i.imgur.com/dBC2KEc.png)
 
 The main sticky window for showing text was created as TEXTBLOCK type which allows HTML-like tags. This is great for text formating. You can look at this page for more info:
 https://www.enlightenment.org/develop/legacy/program_guide/evas/textblock_objects
